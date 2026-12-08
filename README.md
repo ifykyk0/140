@@ -14,8 +14,7 @@
 [![Telegram](https://img.shields.io/badge/Telegram-dc__voltage__network-26A5E4?logo=telegram&logoColor=white)](https://t.me/dc_voltage_network)
 
 Comprehensive reverse-engineering documentation, system architecture analysis, configuration backups, control plane scripts, and management CLI for the **Jio AirFiber 5G Outdoor Unit (JODU52140)**.
-
-> **Community & Updates:** Join our Telegram channel **[t.me/dc_voltage_network](https://t.me/dc_voltage_network)** for firmware research, hardware mods, and live updates.
+)** for firmware research, hardware mods, and live updates.
 
 ![Unlocked Web UI](docs/images/web_ui_unlocked.png)
 
