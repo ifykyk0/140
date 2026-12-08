@@ -11,7 +11,7 @@
 [![ODM](https://img.shields.io/badge/ODM-LUXSHARE--ICT-red.svg)]()
 [![Network](https://img.shields.io/badge/5G-SA%20n78%20(100MHz)-purple.svg)]()
 [![WebUI](https://img.shields.io/badge/WebUI-Unlocked%20(Router%20Mode)-success.svg)]()
-[![Telegram](https://img.shields.io/badge/Telegram-dc__voltage__network-26A5E4?logo=telegram&logoColor=white)](https://t.me/dc_voltage_network)
+
 
 Comprehensive reverse-engineering documentation, system architecture analysis, configuration backups, control plane scripts, and management CLI for the **Jio AirFiber 5G Outdoor Unit (JODU52140)**.
 )** for firmware research, hardware mods, and live updates.
